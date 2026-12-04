@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Micro Effects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>MotionUI</h2>
+        <span>CSS Micro Effects</span>
+    </header>
+
+    <main class="container">
+
+<section class="hero">
+    <h1>Bring Your Interface to Life ✨</h1>
+    <p>
+        Explore beautiful animations, smooth transitions,
+        interactive components and modern UI experiences.
+    </p>
+</section>
+        <!-- Toast Notifications -->
+        <section class="panel">
+            <h2>Toast Notifications</h2>
+            <p>Click a button to display an animated notification.</p>
+
+            <div class="button-group">
+                <button class="btn success" onclick="showToast('Success! Operation completed.', 'success')">Success</button>
+                <button class="btn danger" onclick="showToast('Error! Something went wrong.', 'error')">Error</button>
+                <button class="btn warning" onclick="showToast('Warning! Please check again.', 'warning')">Warning</button>
+                <button class="btn info" onclick="showToast('Information updated successfully.', 'info')">Info</button>
+            </div>
+        </section>
+
+        <!-- Loading Animation -->
+        <section class="panel">
+            <h2>Loading Animation</h2>
+            <p>Experience a smooth skeleton loading effect.</p>
+
+            <div id="skeleton" class="skeleton-card">
+                <div class="skeleton-image shimmer"></div>
+                <div class="skeleton-line shimmer"></div>
+                <div class="skeleton-line short shimmer"></div>
+            </div>
+
+            <div id="loadedContent" class="loaded-content hidden">
+                <div class="profile-icon">✓</div>
+                <h3>Content Loaded!</h3>
+                <p>Your content is ready to view.</p>
+            </div>
+
+            <button class="btn primary" onclick="startLoading()">Reload Content</button>
+        </section>
+
+        <!-- Hover Cards -->
+        <section class="panel">
+            <h2>Hover Micro-Interactions</h2>
+
+            <div class="cards">
+                <div class="effect-card">
+                    <div class="emoji">🚀</div>
+                    <h3>Fast Animation</h3>
+                    <p>Enjoy smooth hover transitions.</p>
+                </div>
+
+                <div class="effect-card">
+                    <div class="emoji">✨</div>
+                    <h3>Glow Effects</h3>
+                    <p>Subtle glowing visual effects.</p>
+                </div>
+
+                <div class="effect-card">
+                    <div class="emoji">🎨</div>
+                    <h3>Creative UI</h3>
+                    <p>Beautiful interactive components.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Toggle Switch -->
+        <section class="panel">
+            <h2>Animated Toggle Switch</h2>
+
+            <label class="toggle">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider"></span>
+            </label>
+
+            <p id="toggleText">Dark mode is OFF</p>
+        </section>
+
+        <!-- Progress Bar -->
+        <section class="panel">
+            <h2>Animated Progress Bar</h2>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="progressText">0% completed</p>
+            <button class="btn primary" onclick="startProgress()">Start Progress</button>
+        </section>
+
+        <!-- Modal -->
+        <section class="panel">
+            <h2>Modal Micro-Interaction</h2>
+            <button class="btn primary" onclick="openModal()">Open Modal</button>
+        </section>
+
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button class="close" onclick="closeModal()">×</button>
+            <h2>Hello! 🙂</h2>
+            <p>This is an animated modal popup.</p>
+            <button class="btn primary" onclick="closeModal()">Got it</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Day 2 Task | Interactive CSS Micro-Effects</p>
+        <p>Built with HTML, CSS and Vanilla JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
